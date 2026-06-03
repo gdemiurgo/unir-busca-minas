@@ -1,0 +1,25 @@
+# Carpetas de compilación de Visual Studio
+x64/
+Debug/
+Release/
+x64/
+ipch/
+.vs/
+
+# Archivos generados
+*.obj
+*.pch
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.exe
+*.log
+*.tlog
+*.lastbuildstate
+*.idb
+*.ipdb
+*.iobj
+
+# Usuario
+*.user
